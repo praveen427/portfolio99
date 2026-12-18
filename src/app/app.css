@@ -1,0 +1,367 @@
+/* NAVBAR */
+
+.navbar {
+  padding: 16px 0;
+}
+
+.navbar-brand {
+  font-size: 25px;
+  color: #172554;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #475569;
+}
+
+.nav-link:hover {
+  color: #2563eb;
+}
+
+
+/* HERO SECTION */
+
+.hero-section {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 120px 0 80px;
+  background: linear-gradient(
+    120deg,
+    #eff6ff,
+    #ffffff,
+    #f8fafc
+  );
+}
+
+.hero-title {
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 800;
+  color: #172554;
+}
+
+.hero-subtitle {
+  font-size: clamp(23px, 3vw, 32px);
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.hero-description {
+  max-width: 550px;
+  line-height: 1.9;
+  color: #64748b;
+  font-size: 17px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 25px;
+  padding: 45px 25px;
+  box-shadow: 0 15px 50px rgba(15, 23, 42, .08);
+}
+
+.profile-circle {
+  width: 180px;
+  height: 180px;
+  margin: auto;
+  border-radius: 50%;
+  background: #dbeafe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563eb;
+  font-size: 100px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 20px;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.social-links a:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateY(-4px);
+}
+
+
+/* COMMON SECTION */
+
+.section-padding {
+  padding: 90px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-heading span {
+  color: #2563eb;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.section-heading h2 {
+  font-size: 38px;
+  font-weight: 800;
+  color: #172554;
+  margin-top: 10px;
+}
+
+
+/* ABOUT */
+
+.about-card {
+  padding: 50px 25px;
+  text-align: center;
+  border-radius: 20px;
+  background: #eff6ff;
+}
+
+.about-card i {
+  font-size: 55px;
+  color: #2563eb;
+}
+
+.about-card h3 {
+  margin-top: 15px;
+  font-size: 35px;
+  font-weight: 800;
+}
+
+
+/* SKILLS */
+
+.skills-section {
+  background: #f8fafc;
+}
+
+.skill-form-card {
+  border: none;
+  border-radius: 18px;
+}
+
+.skill-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 25px;
+  height: 100%;
+  transition: .3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, .08);
+}
+
+.skill-icon {
+  font-size: 30px;
+  color: #2563eb;
+}
+
+.skill-actions button {
+  margin-left: 5px;
+}
+
+.progress {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 20px;
+}
+
+.progress-bar {
+  background: linear-gradient(
+    90deg,
+    #2563eb,
+    #60a5fa
+  );
+  border-radius: 20px;
+}
+
+
+/* PROJECTS */
+
+.project-card {
+  padding: 35px 25px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  height: 100%;
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, .08);
+}
+
+.project-icon {
+  font-size: 40px;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.project-card h4 {
+  font-weight: 700;
+  color: #172554;
+}
+
+.project-card p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.project-tags span {
+  display: inline-block;
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 5px 4px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* EXPERIENCE */
+
+.experience-section {
+  background: #f8fafc;
+}
+
+.experience-card {
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  border-left: 5px solid #2563eb;
+  border-radius: 15px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, .05);
+}
+
+.experience-card li {
+  margin-bottom: 12px;
+  color: #475569;
+}
+
+
+/* CONTACT */
+
+
+/* CONTACT SECTION */
+
+.contact-card {
+  max-width: 800px;
+  margin: auto;
+  padding: 45px 30px;
+  border-radius: 25px;
+  background: #eff6ff;
+}
+
+.contact-icon {
+  font-size: 55px;
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.contact-card h3 {
+  font-weight: 800;
+  color: #172554;
+}
+
+.resume-card {
+  background: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 20px;
+  padding: 30px 20px;
+}
+
+.resume-icon {
+  font-size: 55px;
+  color: #2563eb;
+}
+
+.resume-card h4 {
+  color: #172554;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.resume-card .btn {
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-weight: 600;
+}
+
+.resume-card .btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 576px) {
+  .contact-card {
+    padding: 25px 15px;
+  }
+
+  .resume-card .btn {
+    width: 100%;
+  }
+}
+
+
+
+/* FOOTER */
+
+.footer {
+  padding: 35px 0;
+  background: #172554;
+  color: white;
+}
+
+.footer p {
+  color: #cbd5e1;
+  margin-top: 10px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    text-align: center;
+    padding: 120px 0 60px;
+  }
+
+  .hero-description {
+    margin: auto;
+  }
+
+  .hero-section .d-flex {
+    justify-content: center;
+  }
+
+  .section-padding {
+    padding: 65px 0;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .experience-card {
+    padding: 25px;
+  }
+
+}

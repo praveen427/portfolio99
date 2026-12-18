@@ -1,0 +1,620 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#home">
+      Praveen<span class="text-primary">.Dev</span>
+    </a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto gap-lg-3">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">Projects</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#experience">Experience</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-lg-7">
+
+        <p class="text-primary fw-semibold">
+          HELLO, I'M
+        </p>
+
+        <h1 class="hero-title">
+          Praveen Kumar
+        </h1>
+
+        <h2 class="hero-subtitle">
+           Angular Developer
+        </h2>
+
+        <p class="hero-description">
+          I am a passionate Software Developer specializing
+          in Angular, TypeScript, JavaScript and modern web
+          application development.
+        </p>
+
+        <div class="d-flex gap-3 flex-wrap mt-4">
+
+          <a href="#projects" class="btn btn-primary btn-lg">
+            View My Work
+          </a>
+
+          <a href="#contact" class="btn btn-outline-primary btn-lg">
+            Contact Me
+          </a>
+
+        </div>
+
+        <div class="social-links mt-4">
+          <a href="https://github.com/"
+             target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-github"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/praveen-kumar64469215a/"
+             target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-linkedin"></i>
+          </a>
+
+          <a href="mailto:yourmail@gmail.com">
+            <i class="bi bi-envelope"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="col-lg-5 text-center mt-5 mt-lg-0">
+
+        <div class="profile-card">
+          <div class="profile-circle">
+            <i class="bi bi-person-fill"></i>
+          </div>
+
+          <h4 class="mt-3">Angular Developer</h4>
+          <p class="text-muted mb-0">
+            Building modern web applications
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section-padding">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>INTRODUCTION</span>
+      <h2>About Me</h2>
+    </div>
+
+    <div class="row align-items-center">
+
+      <div class="col-lg-5 mb-4">
+        <div class="about-card">
+          <i class="bi bi-code-slash"></i>
+          <h3>5+ Years</h3>
+          <p>IT Professional Experience</p>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+
+        <h3>Passionate Frontend Developer</h3>
+
+        <p>
+          I am an experienced Software Developer with
+          expertise in Angular, TypeScript, JavaScript,
+          HTML, CSS and Bootstrap.
+        </p>
+
+        <p>
+          I enjoy developing responsive, reusable and
+          user-friendly web applications. I have experience
+          working with REST APIs, Angular components,
+          services, routing and reactive programming.
+        </p>
+
+        <p>
+          My goal is to build scalable applications and
+          continuously improve my technical skills.
+        </p>
+
+        <a href="#contact" class="btn btn-primary">
+          Let's Connect
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SKILLS SECTION WITH CRUD -->
+<section id="skills" class="section-padding skills-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>MY EXPERTISE</span>
+      <h2>Technical Skills</h2>
+      <p>Manage and showcase my technical skills</p>
+    </div>
+
+    <!-- SKILL CRUD FORM -->
+    <div class="card skill-form-card shadow-sm mb-5">
+
+      <div class="card-body p-4">
+
+        <h4 class="mb-4">
+          {{ isEditing ? 'Update Skill' : 'Add New Skill' }}
+        </h4>
+
+        <form (ngSubmit)="saveSkill()" #skillFormRef="ngForm">
+
+          <div class="row g-3">
+
+            <div class="col-md-4">
+              <label class="form-label">Skill Name</label>
+
+              <input type="text"
+                class="form-control"
+                name="name"
+                [(ngModel)]="skillForm.name"
+                placeholder="Example: Angular"
+                required>
+            </div>
+
+            <div class="col-md-3">
+              <label class="form-label">Category</label>
+
+              <select class="form-select"
+                name="category"
+                [(ngModel)]="skillForm.category">
+
+                <option value="Frontend">Frontend</option>
+                <option value="Backend">Backend</option>
+                <option value="Database">Database</option>
+                <option value="Tools">Tools</option>
+
+              </select>
+            </div>
+
+            <div class="col-md-3">
+              <label class="form-label">Skill Level (%)</label>
+
+              <input type="number"
+                class="form-control"
+                name="level"
+                [(ngModel)]="skillForm.level"
+                min="1" max="100"
+                required>
+            </div>
+
+            <div class="col-md-2 d-flex align-items-end">
+
+              <button type="submit"
+                class="btn btn-primary w-100"
+                [disabled]="skillFormRef.invalid">
+
+                {{ isEditing ? 'Update' : 'Add' }}
+
+              </button>
+
+            </div>
+
+          </div>
+
+          <button type="button"
+            class="btn btn-sm btn-outline-secondary mt-3"
+            *ngIf="isEditing"
+            (click)="resetForm()">
+
+            Cancel Edit
+
+          </button>
+
+        </form>
+      </div>
+    </div>
+
+
+    <!-- SKILL CARDS -->
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4"
+        *ngFor="let skill of skills">
+
+        <div class="skill-card">
+
+          <div class="d-flex justify-content-between">
+
+            <div class="skill-icon">
+              <i [class]="skill.icon"></i>
+            </div>
+
+            <div class="skill-actions">
+
+              <button class="btn btn-sm btn-light"
+                type="button"
+                (click)="editSkill(skill)"
+                title="Edit skill">
+
+                <i class="bi bi-pencil"></i>
+
+              </button>
+
+              <button class="btn btn-sm btn-light text-danger"
+                type="button"
+                (click)="deleteSkill(skill.id)"
+                title="Delete skill">
+
+                <i class="bi bi-trash"></i>
+
+              </button>
+
+            </div>
+
+          </div>
+
+          <h5 class="mt-3">{{ skill.name }}</h5>
+
+          <p class="text-muted small">
+            {{ skill.category }}
+          </p>
+
+          <div class="d-flex justify-content-between mb-2">
+
+            <span>Proficiency</span>
+
+            <strong>{{ skill.level }}%</strong>
+
+          </div>
+
+          <div class="progress">
+
+            <div class="progress-bar"
+              role="progressbar"
+              [style.width.%]="skill.level"
+              [attr.aria-valuenow]="skill.level"
+              aria-valuemin="0"
+              aria-valuemax="100">
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <p class="text-center mt-4 text-muted">
+      Total Skills: {{ skills.length }}
+    </p>
+
+  </div>
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section-padding">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>MY WORK</span>
+      <h2>Featured Projects</h2>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+
+          <div class="project-icon">
+            <i class="bi bi-diagram-3"></i>
+          </div>
+
+          <h4>Product Mapping</h4>
+
+          <p>
+            Developed an interactive product mapping
+            application using Angular and JavaScript.
+          </p>
+
+          <div class="project-tags">
+            <span>Angular</span>
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Bootstrap</span>
+            <span>Git</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+
+          <div class="project-icon">
+            <i class="bi bi-shield-lock"></i>
+          </div>
+
+          <h4>Admin Dashboard</h4>
+
+          <p>
+            Built an administration dashboard with
+            role-based access and token management.
+          </p>
+
+          <div class="project-tags">
+            <span>Angular</span>
+            <span>REST API</span>
+            <span>Bootstrap</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card">
+
+          <div class="project-icon">
+            <i class="bi bi-cart"></i>
+          </div>
+
+          <h4>E-Commerce Application</h4>
+
+          <p>
+            Developed a responsive shopping application
+            with product listing and cart functionality.
+          </p>
+
+          <div class="project-tags">
+            <span>Angular</span>
+            <span>JSON</span>
+            <span>Bootstrap</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- EXPERIENCE SECTION -->
+<section id="experience" class="section-padding experience-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>CAREER JOURNEY</span>
+      <h2>Professional Experience</h2>
+    </div>
+
+    <div class="experience-card">
+
+      <h4>Associate Consultant</h4>
+
+      <h5 class="text-primary">Virtusa</h5>
+
+      <p class="text-muted">
+        Software Development | Angular
+      </p>
+
+      <p>
+        Worked on enterprise web application development
+        using Angular, TypeScript, JavaScript, HTML,
+        CSS and REST APIs.
+      </p>
+
+      <ul>
+        <li>Developed reusable Angular components.</li>
+        <li>Integrated REST APIs.</li>
+        <li>Implemented responsive user interfaces.</li>
+        <li>Worked with Git and Agile methodologies.</li>
+      </ul>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section-padding">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>GET IN TOUCH</span>
+      <h2>Contact Me</h2>
+      <p>Let's connect and build something amazing</p>
+    </div>
+
+    <div class="contact-card">
+
+      <div class="text-center mb-4">
+
+        <div class="contact-icon">
+          <i class="bi bi-person-workspace"></i>
+        </div>
+
+        <h3>Let's Work Together</h3>
+
+        <p>
+          I am looking for opportunities to contribute
+          my Angular development skills to innovative projects.
+        </p>
+
+      </div>
+
+      <!-- RESUME SECTION -->
+
+      <div class="resume-card">
+
+        <div class="text-center mb-3">
+
+          <i class="bi bi-file-earmark-pdf resume-icon"></i>
+
+          <h4>My Resume</h4>
+
+          <p class="text-muted">
+            Upload or download my professional resume.
+          </p>
+
+          <small class="text-primary">
+            {{ resumeName }}
+          </small>
+
+        </div>
+
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+          <!-- UPLOAD RESUME -->
+
+          <label class="btn btn-outline-primary">
+
+            <i class="bi bi-cloud-upload"></i>
+            Upload Resume
+
+            <input
+              type="file"
+              hidden
+              accept=".pdf,.doc,.docx"
+              (change)="uploadResume($event)">
+
+          </label>
+
+          <!-- DOWNLOAD RESUME -->
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            (click)="downloadResume()">
+
+            <i class="bi bi-download"></i>
+            Download Resume
+
+          </button>
+
+        </div>
+
+        <div class="text-center mt-3">
+
+          <button
+            type="button"
+            class="btn btn-sm btn-link text-danger"
+            (click)="deleteResume()">
+
+            Remove Uploaded Resume
+
+          </button>
+
+        </div>
+
+        <p class="text-muted text-center small mt-2">
+          Accepted formats: PDF, DOC, DOCX | Maximum 2 MB
+        </p>
+
+      </div>
+
+      <!-- EMAIL AND SOCIAL LINKS -->
+
+      <div class="text-center mt-4">
+
+        <a href="mailto:yourmail@gmail.com"
+          class="btn btn-primary btn-lg">
+
+          <i class="bi bi-envelope"></i>
+          Send Email
+
+        </a>
+
+        <div class="social-links mt-4">
+
+          <a href="https://linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <i class="bi bi-linkedin"></i>
+
+          </a>
+
+          <a href="https://github.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <i class="bi bi-github"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="container text-center">
+
+    <h5>Praveen.Dev</h5>
+
+    <p>
+      Designed & Developed with Angular 20
+    </p>
+
+    <p class="mb-0">
+      © 2026 Praveen Kumar. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>

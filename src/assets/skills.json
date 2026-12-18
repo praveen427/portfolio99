@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Angular",
+    "category": "Frontend",
+    "level": 90,
+    "icon": "bi bi-code-slash"
+  },
+  {
+    "id": 2,
+    "name": "TypeScript",
+    "category": "Frontend",
+    "level": 85,
+    "icon": "bi bi-filetype-tsx"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript",
+    "category": "Frontend",
+    "level": 85,
+    "icon": "bi bi-filetype-js"
+  },
+  {
+    "id": 4,
+    "name": "HTML5",
+    "category": "Frontend",
+    "level": 90,
+    "icon": "bi bi-filetype-html"
+  },
+  {
+    "id": 5,
+    "name": "CSS3",
+    "category": "Frontend",
+    "level": 85,
+    "icon": "bi bi-filetype-css"
+  },
+  {
+    "id": 6,
+    "name": "Bootstrap",
+    "category": "Frontend",
+    "level": 85,
+    "icon": "bi bi-bootstrap"
+  },
+  {
+    "id": 7,
+    "name": "REST API",
+    "category": "Backend",
+    "level": 80,
+    "icon": "bi bi-cloud"
+  },
+  {
+    "id": 8,
+    "name": "Git",
+    "category": "Tools",
+    "level": 80,
+    "icon": "bi bi-git"
+  }
+]
